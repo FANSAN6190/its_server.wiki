@@ -6,3 +6,5 @@ A Mobile application, serves as a user-friendly interface, from which users can 
 
 **On Server side -**
 The Server will provide a user-friendly, and efficient way of processing information from citizens, into an interactive dashboard that will be available in the public domain, and can also be monitored by municipal authorities. 
+
+
